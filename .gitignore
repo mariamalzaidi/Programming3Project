@@ -1,0 +1,4 @@
+project
+project.exe
+*.tmp
+commit.sh
